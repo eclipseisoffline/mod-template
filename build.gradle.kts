@@ -14,8 +14,8 @@ multimod {
 
     minecraft {
         minecraft = libs.minecraft
-        supportedMinecraftVersions = ">=26.3 ~26.3-"
-        neoForgeSupportedMinecraftVersions = "26.3"
+        supportedMinecraftVersions = ">=26.4"
+        neoForgeSupportedMinecraftVersions = "26.4"
     }
 
     resourceConfiguration.defaults()
